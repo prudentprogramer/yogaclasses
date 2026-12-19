@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal online yoga and meditation for adults 50+. Gentle, one-to-one guidance from a certified yoga instructor with five years of experience.">
+  <meta name="theme-color" content="#f6f4ed">
+  <title>Everwell Yoga | Personal Yoga for Life After 50</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#263a32;--muted:#65736b;--sage:#718a78;--sage-dark:#496653;--cream:#f6f4ed;--paper:#fffefa;--line:#e5e8df;--gold:#c69c62}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none} img{max-width:100%;display:block} .wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{padding:12px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)} .topbar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(246,244,237,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(229,232,223,.8)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:.02em;font-size:20px}.brandmark{width:38px;height:38px;border-radius:50% 50% 50% 8px;background:var(--sage);display:grid;place-items:center;color:white;font-family:Georgia;font-size:23px;transform:rotate(-8deg)}.navlinks{display:flex;align-items:center;gap:27px;font-size:14px;color:#526158}.navlinks a:hover{color:var(--sage-dark)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border-radius:999px;background:var(--sage-dark);color:white;font-weight:700;font-size:14px;border:1px solid var(--sage-dark);transition:.2s}.btn:hover{background:#354f3e;transform:translateY(-1px)}.btn.secondary{background:transparent;color:var(--ink);border-color:#bdc8bc}.btn.small{padding:11px 17px}
+    .hero{padding:76px 0 72px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:56px}.eyebrow{color:var(--sage-dark);font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+    h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.12;letter-spacing:-.025em}h1{font-size:clamp(44px,5.3vw,70px);margin:20px 0 22px;max-width:650px}h1 em{font-style:normal;color:var(--sage)}.hero p{font-size:18px;color:var(--muted);max-width:530px;margin:0 0 29px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.trustline{display:flex;align-items:center;gap:18px;margin-top:28px;color:var(--muted);font-size:12px;flex-wrap:wrap}.trustline span{display:flex;align-items:center;gap:7px}.check{color:var(--sage-dark);font-weight:700}
+    .hero-visual{position:relative;min-height:510px}.hero-photo{position:absolute;inset:0 18px 20px 30px;border-radius:48% 48% 22px 22px;overflow:hidden;background:linear-gradient(145deg,#d8dfd1,#a9b9a5)}.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center}.photo-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(31,52,40,.25))}.floating-note{position:absolute;left:0;bottom:0;background:var(--paper);padding:18px 20px;border-radius:15px;box-shadow:0 16px 45px #293c301a;max-width:230px}.floating-note strong{display:block;font-family:"Playfair Display";font-size:19px}.floating-note small{color:var(--muted)}.round-seal{position:absolute;right:0;top:28px;width:112px;height:112px;border-radius:50%;background:#e8ebdf;display:grid;place-items:center;text-align:center;color:var(--sage-dark);font-size:11px;font-weight:700;line-height:1.35;transform:rotate(8deg);border:1px solid #d4ddcf}
+    .proof{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:23px 0}.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}.proof-item+ .proof-item{border-left:1px solid var(--line)}.proof-item strong{display:block;font-family:"Playfair Display";font-size:24px}.proof-item span{font-size:12px;color:var(--muted)}
+    section{padding:88px 0}.section-head{max-width:670px;margin:0 auto 44px;text-align:center}.section-head .eyebrow{justify-content:center}.section-head h2{font-size:clamp(34px,4vw,48px);margin:16px 0}.section-head p{color:var(--muted);margin:0;font-size:16px}
+    .benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.benefit{padding:27px;background:var(--paper);border:1px solid var(--line);border-radius:18px}.benefit .num{font-family:"Playfair Display";font-size:34px;color:#a8b5a2}.benefit h3{font-size:23px;margin:12px 0 9px}.benefit p{color:var(--muted);font-size:14px;margin:0}
+    .split{background:#e9ede4}.split-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}.split-image{height:500px;border-radius:220px 220px 18px 18px;overflow:hidden;background:#c9d4c4}.split-image img{width:100%;height:100%;object-fit:cover}.split-copy h2{font-size:clamp(35px,4vw,49px);margin:17px 0}.split-copy p{color:var(--muted)}.ticks{list-style:none;padding:0;margin:24px 0}.ticks li{padding:9px 0;border-bottom:1px solid #d8dfd5;color:#46584c}.ticks li:before{content:"✓";color:var(--sage-dark);font-weight:700;margin-right:12px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.step{padding:28px 24px;border-top:2px solid #c3cfbd;background:var(--paper);border-radius:0 0 16px 16px}.step b{font-family:"Playfair Display";font-size:38px;color:#a6b39f}.step h3{font-size:22px;margin:12px 0}.step p{color:var(--muted);font-size:14px;margin:0}
+    .pricing{background:#f0f1e9}.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}.price-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:29px;display:flex;flex-direction:column}.price-card.featured{background:#304b3b;color:white;border-color:#304b3b;transform:translateY(-10px)}.price-card .tag{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--sage-dark);font-weight:700}.price-card.featured .tag,.price-card.featured p,.price-card.featured li{color:#dce6dc}.price-card h3{font-size:25px;margin:12px 0 5px}.price{font-family:"Playfair Display";font-size:44px;margin:10px 0 0}.price small{font:14px "DM Sans";opacity:.7}.price-card p{color:var(--muted);font-size:13px;min-height:42px}.price-card ul{padding-left:18px;margin:12px 0 25px;font-size:14px;flex:1}.price-card li{padding:5px 0;color:#526158}.price-card .btn{width:100%;background:transparent;color:var(--ink);border-color:#bdc8bc}.price-card.featured .btn{background:#f4f2e9;color:#2e4738;border-color:#f4f2e9}
+    .instructor{display:grid;grid-template-columns:.8fr 1.2fr;gap:58px;align-items:center}.instructor-photo{height:440px;border-radius:18px;overflow:hidden;background:#d8dfd1}.instructor-photo img{width:100%;height:100%;object-fit:cover}.instructor-copy h2{font-size:44px;margin:14px 0}.credential{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;background:#e9ede4;color:var(--sage-dark);border-radius:99px;font-size:12px;font-weight:700}.instructor-copy p{color:var(--muted)}.note{font-size:12px;color:#77837a;background:#f3f3ed;padding:13px 15px;border-radius:10px}
+    .faq{max-width:820px;margin:auto}.faq details{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:18px 20px}.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:20px}.faq summary:after{content:"+";color:var(--sage-dark);font-size:20px}.faq details[open] summary:after{content:"−"}.faq details p{color:var(--muted);font-size:14px;margin:14px 0 0}
+    .final-cta{padding:80px 0;background:#304b3b;color:white;text-align:center}.final-cta h2{font-size:clamp(36px,4.5vw,54px);max-width:720px;margin:16px auto}.final-cta p{color:#dce6dc;max-width:590px;margin:0 auto 26px}.final-cta .btn{background:#f4f2e9;color:#2e4738;border-color:#f4f2e9}.final-cta .eyebrow{color:#d9c39f;justify-content:center}.final-cta .eyebrow:before{background:#d9c39f}
+    footer{padding:35px 0;background:#24392e;color:#dce5dc}.footer-grid{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;align-items:center}.footer-brand{font-family:"Playfair Display";font-size:23px}.footer-small{font-size:12px;color:#b6c4b8;max-width:580px}
+    .wa-float{position:fixed;right:22px;bottom:22px;z-index:30;background:#238c59;color:white;border-radius:999px;padding:14px 18px;font-size:13px;font-weight:700;box-shadow:0 8px 25px #183b2b40;display:flex;align-items:center;gap:9px}.wa-icon{width:21px;height:21px;border:2px solid white;border-radius:50%;display:grid;place-items:center;font-size:12px}
+    @media(max-width:850px){.navlinks{display:none}.hero-grid,.split-grid,.instructor{grid-template-columns:1fr}.hero{padding-top:52px}.hero-visual{min-height:420px}.benefit-grid,.price-grid{grid-template-columns:1fr 1fr}.price-card.featured{transform:none}.split-image{height:390px;max-width:500px;margin:auto}.instructor-photo{height:360px;max-width:500px}.steps{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.wrap{width:min(100% - 32px,1160px)}nav{height:66px}.brand{font-size:18px}.hero{padding:43px 0 55px}.hero-grid{gap:34px}h1{font-size:43px}.hero p{font-size:16px}.hero-visual{min-height:350px}.hero-photo{inset:0 8px 15px 20px}.round-seal{width:88px;height:88px;font-size:9px}.floating-note{max-width:190px;padding:13px 15px}.proof-grid{grid-template-columns:1fr;gap:15px}.proof-item+.proof-item{border-left:0;border-top:1px solid var(--line);padding-top:13px}.proof-item strong{font-size:21px}section{padding:65px 0}.benefit-grid,.price-grid,.steps{grid-template-columns:1fr}.section-head{margin-bottom:30px}.split-image{height:330px}.instructor-photo{height:310px}.instructor-copy h2{font-size:37px}.wa-float{right:14px;bottom:14px;padding:12px 15px}.topbar .wrap{justify-content:center;text-align:center}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>Personal online yoga for adults 50+</span><span>One-to-one sessions · English-speaking instruction · Worldwide</span></div></div>
+  <header><nav class="wrap">
+    <a class="brand" href="#home"><span class="brandmark">e</span><span>everwell <span style="font-weight:400;color:#718a78">yoga</span></span></a>
+    <div class="navlinks"><a href="#approach">Our approach</a><a href="#classes">Classes</a><a href="#instructor">Instructor</a><a href="#pricing">Plans</a><a href="#faq">FAQs</a></div>
+    <a class="btn small" href="#contact">Free introduction <span>↗</span></a>
+  </nav></header>
+
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">A gentler way to feel your best</div>
+        <h1>Make room for more <em>good days.</em></h1>
+        <p>Personal online yoga and meditation for adults over 50. Move at your own pace, with a certified instructor guiding you one-to-one from the comfort of home.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">Book a free introduction <span>→</span></a><a class="btn secondary" href="#approach">Discover our approach</a></div>
+        <div class="trustline"><span><b class="check">✓</b> Certified instructor</span><span><b class="check">✓</b> 5 years' experience</span><span><b class="check">✓</b> Personal sessions</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1100&q=85" alt="Woman practising a calm yoga pose in a bright studio"><div class="photo-overlay"></div></div>
+        <div class="round-seal">GENTLE<br>PERSONAL<br>GUIDANCE</div>
+        <div class="floating-note"><strong>Your pace. Your practice.</strong><small>Thoughtful guidance, shaped around you.</small></div>
+      </div>
+    </div></section>
+
+    <div class="proof"><div class="wrap proof-grid">
+      <div class="proof-item"><strong>1-to-1</strong><span>Personal attention in every class</span></div>
+      <div class="proof-item"><strong>50+</strong><span>Designed with mature adults in mind</span></div>
+      <div class="proof-item"><strong>5 years</strong><span>Instructor experience</span></div>
+    </div></div>
+
+    <section id="approach"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">A practice that meets you where you are</div><h2>You don't have to be flexible to begin.</h2><p>Whether you're returning to movement or trying yoga for the first time, your sessions can be adapted to your comfort, experience and personal goals.</p></div>
+      <div class="benefit-grid">
+        <article class="benefit"><div class="num">01</div><h3>Feel more at ease</h3><p>Explore gentle movement, breathing and relaxation as part of a more mindful daily routine.</p></article>
+        <article class="benefit"><div class="num">02</div><h3>Move at your pace</h3><p>Choose suitable variations, take breaks and build a practice that respects your current ability.</p></article>
+        <article class="benefit"><div class="num">03</div><h3>Be personally guided</h3><p>Work directly with one instructor who gets to know your preferences and helps you stay consistent.</p></article>
+      </div>
+    </div></section>
+
+    <section class="split" id="classes"><div class="wrap split-grid">
+      <div class="split-image"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=85" alt="Peaceful meditation practice in natural light"></div>
+      <div class="split-copy"><div class="eyebrow">Your personal wellness practice</div><h2>Simple sessions. Thoughtful guidance.</h2><p>Every private session is shaped around what feels appropriate for you that day. Depending on your needs and instructor assessment, your practice may include:</p>
+        <ul class="ticks"><li>Gentle yoga and mindful stretching</li><li>Chair-based options where suitable</li><li>Breathing exercises and guided meditation</li><li>Balance and mobility-focused movement</li><li>Relaxation and a simple home practice</li></ul>
+        <a class="btn" href="#contact">Ask about your first session →</a>
+      </div>
+    </div></section>
+
+    <section><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Getting started is easy</div><h2>Three calm steps to begin.</h2><p>No complicated sign-up. First, let's have a conversation and see whether the approach is right for you.</p></div>
+      <div class="steps">
+        <article class="step"><b>01</b><h3>Say hello</h3><p>Book a complimentary 15-minute introductory conversation on WhatsApp or video call.</p></article>
+        <article class="step"><b>02</b><h3>Talk about you</h3><p>Share your experience, preferences and goals. We'll discuss suitable class options and any relevant precautions.</p></article>
+        <article class="step"><b>03</b><h3>Begin one-to-one</h3><p>Choose a plan and arrange your private online sessions at a mutually convenient time.</p></article>
+      </div>
+    </div></section>
+
+    <section class="pricing" id="pricing"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Personal time, clear pricing</div><h2>Choose a rhythm that feels right.</h2><p>Suggested introductory monthly plans in USD. Your first 15-minute conversation is complimentary.</p></div>
+      <div class="price-grid">
+        <article class="price-card"><div class="tag">A gentle beginning</div><h3>Gentle Start</h3><div class="price">$79 <small>/ month</small></div><p>For a steady introduction to personal yoga.</p><ul><li>8 private sessions per month</li><li>45 minutes per session</li><li>Gentle yoga and relaxation</li><li>Online, one-to-one guidance</li></ul><a class="btn" href="#contact" data-plan="Gentle Start">Ask about this plan</a></article>
+        <article class="price-card featured"><div class="tag">Most popular rhythm</div><h3>Balanced Living</h3><div class="price">$119 <small>/ month</small></div><p>A balanced routine of movement and mindfulness.</p><ul><li>12 private sessions per month</li><li>45 minutes per session</li><li>Yoga, breathing and meditation</li><li>Personal practice suggestions</li></ul><a class="btn" href="#contact" data-plan="Balanced Living">Ask about this plan</a></article>
+        <article class="price-card"><div class="tag">A fuller routine</div><h3>Complete Wellness</h3><div class="price">$179 <small>/ month</small></div><p>For those who prefer more frequent guidance.</p><ul><li>20 private sessions per month</li><li>45 minutes per session</li><li>Yoga and guided meditation</li><li>Regular progress conversations</li></ul><a class="btn" href="#contact" data-plan="Complete Wellness">Ask about this plan</a></article>
+      </div>
+      <p style="text-align:center;color:#6d796f;font-size:12px;margin:25px auto 0;max-width:700px">Prices are introductory proposals and should be confirmed with the instructor before advertising. All sessions are online and scheduled by mutual agreement.</p>
+    </div></section>
+
+    <section id="instructor"><div class="wrap instructor">
+      <div class="instructor-photo"><img src="https://images.unsplash.com/photo-1562088287-bde35a1ea917?auto=format&fit=crop&w=900&q=85" alt="Yoga instructor in a calm yoga studio"></div>
+      <div class="instructor-copy"><div class="eyebrow">A real person, here to guide you</div><h2>Experience, patience and personal attention.</h2><div class="credential">✓ Certified yoga instructor · 5 years' experience</div><p>Your practice deserves care and attention. You'll work directly with an experienced, certified male yoga instructor who can help you explore a suitable routine, answer questions and adapt sessions to your comfort.</p><p>Before your first paid class, take time to meet and discuss what you're looking for. There's no pressure to decide during the introductory conversation.</p><p class="note">Instructor name, certification body and a genuine instructor photograph should be added here before the website is used for paid advertising.</p></div>
+    </div></section>
+
+    <section id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">Questions, answered</div><h2>A little more peace of mind.</h2><p>It's natural to have questions before trying something new.</p></div>
+      <div class="faq">
+        <details><summary>I've never done yoga. Can I still begin?</summary><p>Yes. Beginners are welcome. The introductory conversation helps us understand your experience and discuss an appropriate starting point. You do not need to be flexible to begin.</p></details>
+        <details><summary>I'm over 65. Are the classes suitable for me?</summary><p>Age alone doesn't determine suitability. Sessions can be adapted, but your health, mobility and individual circumstances matter. Please discuss relevant medical conditions or concerns with your healthcare professional before starting.</p></details>
+        <details><summary>What if I have limited mobility or prefer not to get on the floor?</summary><p>Tell the instructor during your introduction. Chair-based or other modified options may be possible when appropriate for your abilities and space.</p></details>
+        <details><summary>How do online private classes work?</summary><p>You'll need a phone, tablet or computer with a camera and a stable internet connection. We'll send simple joining instructions before your session.</p></details>
+        <details><summary>Can my son or daughter arrange classes for me?</summary><p>Of course. A family member can contact us to ask questions or help arrange an introduction. The person taking the class should be involved in agreeing to the sessions.</p></details>
+        <details><summary>Do I need equipment?</summary><p>Usually a stable chair, comfortable clothing and a little clear floor space are enough to start. The instructor can advise you on any additional items after discussing your needs.</p></details>
+        <details><summary>Does yoga treat arthritis, blood pressure or other medical conditions?</summary><p>No medical outcome is promised. Yoga is not a substitute for medical care. Please seek advice from your healthcare professional about whether a particular activity is appropriate for you.</p></details>
+      </div>
+    </div></section>
+
+    <section class="final-cta" id="contact"><div class="wrap"><div class="eyebrow">Your first step can be a conversation</div><h2>Let's find a practice that feels right for you.</h2><p>Ask a question, meet your instructor and learn how private online sessions work. Start with a complimentary 15-minute introduction.</p><a class="btn" id="mainWhatsApp" href="https://wa.me/918708487281?text=Hello%2C%20I%27m%20interested%20in%20a%20free%2015-minute%20introduction%20to%20Everwell%20Yoga.">Chat with your instructor on WhatsApp ↗</a><p style="font-size:12px;margin-top:17px">Serving clients online in the USA, UK, Canada and Australia.</p></div></section>
+  </main>
+
+  <footer><div class="wrap footer-grid"><div><div class="footer-brand">everwell yoga</div><div class="footer-small">Personal online yoga and meditation for adults 50+.</div></div><div class="footer-small">© <span id="year"></span> Everwell Yoga. All rights reserved.<br>Yoga and meditation are wellness practices, not medical treatment.</div></div></footer>
+  <a class="wa-float" href="https://wa.me/918708487281?text=Hello%2C%20I%27d%20like%20to%20know%20more%20about%20personal%20yoga%20classes." aria-label="Chat with Everwell Yoga on WhatsApp"><span class="wa-icon">↗</span> WhatsApp us</a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.querySelectorAll('[data-plan]').forEach(link => {
+      link.addEventListener('click', () => {
+        const plan = link.getAttribute('data-plan');
+        document.getElementById('mainWhatsApp').href =
+          'https://wa.me/918708487281?text=' + encodeURIComponent('Hello, I am interested in the ' + plan + ' plan at Everwell Yoga. Please tell me more and help me book a free introduction.');
+      });
+    });
+  </script>
+</body>
+</html>
