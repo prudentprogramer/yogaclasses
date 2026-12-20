@@ -145,6 +145,13 @@
   <a class="wa-float" href="https://wa.me/918708487281?text=Hello%2C%20I%27d%20like%20to%20know%20more%20about%20personal%20yoga%20classes." aria-label="Chat with Everwell Yoga on WhatsApp"><span class="wa-icon">↗</span> WhatsApp us</a>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+    // Track direct WhatsApp link clicks (including the floating WhatsApp button).
+    document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+      link.addEventListener('click', () => {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({event:'everwell_enquiry_whatsapp_click'});
+      });
+    });
     document.querySelectorAll('[data-plan]').forEach(link => {
       link.addEventListener('click', () => {
         const plan = link.getAttribute('data-plan');
