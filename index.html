@@ -30,6 +30,16 @@
     .faq{max-width:820px;margin:auto}.faq details{background:var(--paper);border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:18px 20px}.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:20px}.faq summary:after{content:"+";color:var(--sage-dark);font-size:20px}.faq details[open] summary:after{content:"−"}.faq details p{color:var(--muted);font-size:14px;margin:14px 0 0}
     .final-cta{padding:80px 0;background:#304b3b;color:white;text-align:center}.final-cta h2{font-size:clamp(36px,4.5vw,54px);max-width:720px;margin:16px auto}.final-cta p{color:#dce6dc;max-width:590px;margin:0 auto 26px}.final-cta .btn{background:#f4f2e9;color:#2e4738;border-color:#f4f2e9}.final-cta .eyebrow{color:#d9c39f;justify-content:center}.final-cta .eyebrow:before{background:#d9c39f}
     footer{padding:35px 0;background:#24392e;color:#dce5dc}.footer-grid{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;align-items:center}.footer-brand{font-family:"Playfair Display";font-size:23px}.footer-small{font-size:12px;color:#b6c4b8;max-width:580px}
+
+    .booking-form{max-width:720px;margin:30px auto 0;padding:26px;background:#f8f7f0;color:var(--ink);border-radius:18px;text-align:left;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .booking-form label{display:block;font-size:12px;font-weight:700;color:#526158;margin-bottom:6px}
+    .booking-form input,.booking-form select,.booking-form textarea{width:100%;font:14px "DM Sans",sans-serif;color:var(--ink);background:white;border:1px solid #d8dfd5;border-radius:9px;padding:12px}
+    .booking-form textarea{min-height:88px;resize:vertical}.booking-form .full{grid-column:1/-1}
+    .booking-form .consent{display:flex;align-items:flex-start;gap:9px;font-size:12px;color:#65736b;font-weight:400}
+    .booking-form .consent input{width:auto;margin-top:3px}.booking-form button{cursor:pointer}
+    .form-help{font-size:12px;color:#65736b;text-align:center;margin:12px auto 0}
+    @media(max-width:560px){.booking-form{grid-template-columns:1fr;padding:18px}.booking-form .full{grid-column:auto}}
+
     .wa-float{position:fixed;right:22px;bottom:22px;z-index:30;background:#238c59;color:white;border-radius:999px;padding:14px 18px;font-size:13px;font-weight:700;box-shadow:0 8px 25px #183b2b40;display:flex;align-items:center;gap:9px}.wa-icon{width:21px;height:21px;border:2px solid white;border-radius:50%;display:grid;place-items:center;font-size:12px}
     @media(max-width:850px){.navlinks{display:none}.hero-grid,.split-grid,.instructor{grid-template-columns:1fr}.hero{padding-top:52px}.hero-visual{min-height:420px}.benefit-grid,.price-grid{grid-template-columns:1fr 1fr}.price-card.featured{transform:none}.split-image{height:390px;max-width:500px;margin:auto}.instructor-photo{height:360px;max-width:500px}.steps{grid-template-columns:1fr 1fr}}
     @media(max-width:560px){.wrap{width:min(100% - 32px,1160px)}nav{height:66px}.brand{font-size:18px}.hero{padding:43px 0 55px}.hero-grid{gap:34px}h1{font-size:43px}.hero p{font-size:16px}.hero-visual{min-height:350px}.hero-photo{inset:0 8px 15px 20px}.round-seal{width:88px;height:88px;font-size:9px}.floating-note{max-width:190px;padding:13px 15px}.proof-grid{grid-template-columns:1fr;gap:15px}.proof-item+.proof-item{border-left:0;border-top:1px solid var(--line);padding-top:13px}.proof-item strong{font-size:21px}section{padding:65px 0}.benefit-grid,.price-grid,.steps{grid-template-columns:1fr}.section-head{margin-bottom:30px}.split-image{height:330px}.instructor-photo{height:310px}.instructor-copy h2{font-size:37px}.wa-float{right:14px;bottom:14px;padding:12px 15px}.topbar .wrap{justify-content:center;text-align:center}}
@@ -118,19 +128,38 @@
       </div>
     </div></section>
 
-    <section class="final-cta" id="contact"><div class="wrap"><div class="eyebrow">Your first step can be a conversation</div><h2>Let's find a practice that feels right for you.</h2><p>Ask a question, meet your instructor and learn how private online sessions work. Start with a complimentary 15-minute introduction.</p><a class="btn" id="mainWhatsApp" href="https://wa.me/918708487281?text=Hello%2C%20I%27m%20interested%20in%20a%20free%2015-minute%20introduction%20to%20Everwell%20Yoga.">Chat with your instructor on WhatsApp ↗</a><p style="font-size:12px;margin-top:17px">Serving clients online in the USA, UK, Canada and Australia.</p></div></section>
+    <section class="final-cta" id="contact"><div class="wrap"><div class="eyebrow">Your first step can be a conversation</div><h2>Let's find a practice that feels right for you.</h2><p>Ask a question, meet your instructor and learn how private online sessions work. Start with a complimentary 15-minute introduction.</p><form class="booking-form" id="bookingForm">
+      <div><label for="visitorName">Your name *</label><input id="visitorName" name="name" autocomplete="name" required maxlength="80" placeholder="Your name"></div>
+      <div><label for="visitorEmail">Email address *</label><input id="visitorEmail" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="you@example.com"></div>
+      <div><label for="visitorCountry">Where are you based?</label><select id="visitorCountry" name="country"><option value="United States">United States</option><option value="Canada">Canada</option><option value="United Kingdom">United Kingdom</option><option value="Australia">Australia</option><option value="Other">Other</option></select></div>
+      <div><label for="visitorPlan">What are you interested in?</label><select id="visitorPlan" name="plan"><option>Free 15-minute introduction</option><option>Gentle Start</option><option>Balanced Living</option><option>Complete Wellness</option><option>Not sure yet</option></select></div>
+      <div class="full"><label for="visitorMessage">Anything you'd like us to know? (optional)</label><textarea id="visitorMessage" name="message" maxlength="500" placeholder="Share your experience, preferences or questions. Please don't include private medical information."></textarea></div>
+      <div class="full"><label class="consent"><input type="checkbox" required><span>I agree to open WhatsApp to send this enquiry. My details will be shared with Everwell Yoga through WhatsApp so the instructor can respond. See the <a href="privacy.html" style="text-decoration:underline">Privacy Policy</a>.</span></label></div>
+      <div class="full" style="text-align:center"><button class="btn" type="submit">Send enquiry on WhatsApp ↗</button></div>
+    </form>
+    <p class="form-help">This form prepares a message in WhatsApp; it does not store or submit your details to this website. Your WhatsApp app or web session will ask you to send the message.</p>
+    <p style="font-size:12px;margin-top:17px">Serving clients online in the USA, UK, Canada and Australia.</p></div></section>
   </main>
 
-  <footer><div class="wrap footer-grid"><div><div class="footer-brand">everwell yoga</div><div class="footer-small">Personal online yoga and meditation for adults 50+.</div></div><div class="footer-small">© <span id="year"></span> Everwell Yoga. All rights reserved.<br>Yoga and meditation are wellness practices, not medical treatment.</div></div></footer>
+  <footer><div class="wrap footer-grid"><div><div class="footer-brand">everwell yoga</div><div class="footer-small">Personal online yoga and meditation for adults 50+.</div></div><div class="footer-small">© <span id="year"></span> Everwell Yoga. All rights reserved.<br><a href="privacy.html" style="text-decoration:underline">Privacy Policy</a> · <a href="terms.html" style="text-decoration:underline">Terms &amp; Cancellation</a><br>Yoga and meditation are wellness practices, not medical treatment.</div></div></footer>
   <a class="wa-float" href="https://wa.me/918708487281?text=Hello%2C%20I%27d%20like%20to%20know%20more%20about%20personal%20yoga%20classes." aria-label="Chat with Everwell Yoga on WhatsApp"><span class="wa-icon">↗</span> WhatsApp us</a>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
-    document.querySelectorAll('[data-plan]').forEach(link => {
-      link.addEventListener('click', () => {
-        const plan = link.getAttribute('data-plan');
-        document.getElementById('mainWhatsApp').href =
-          'https://wa.me/918708487281?text=' + encodeURIComponent('Hello, I am interested in the ' + plan + ' plan at Everwell Yoga. Please tell me more and help me book a free introduction.');
-      });
+    document.getElementById('bookingForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      if (!this.reportValidity()) return;
+      const data = new FormData(this);
+      const message = [
+        'Hello Everwell Yoga, I would like to enquire about online yoga classes.',
+        'Name: ' + data.get('name'),
+        'Email: ' + data.get('email'),
+        'Country: ' + data.get('country'),
+        'Interested in: ' + data.get('plan'),
+        data.get('message') ? 'Message: ' + data.get('message') : ''
+      ].filter(Boolean).join('\\n');
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({event:'everwell_enquiry_whatsapp_click'});
+      window.open('https://wa.me/918708487281?text=' + encodeURIComponent(message), '_blank', 'noopener');
     });
   </script>
 </body>
